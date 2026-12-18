@@ -1,91 +1,56 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08090d">
-  <meta name="description" content="Max Wright — independent IT projects, software experiments and hardware research.">
-  <title>Max Wright — Digital Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#ffffff">
+  <title>Max Wright | Developer &amp; Video Editor</title>
+  <meta name="description" content="Explore web development, Android apps and video editing by Max Wright in Victoria, Australia. See PartFinder and other selected work.">
+  <meta property="og:title" content="Max Wright | Developer &amp; Video Editor">
+  <meta property="og:description" content="Explore web development, Android apps and video editing by Max Wright in Victoria, Australia. See PartFinder and other selected work.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/mw.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dm-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-<div class="beta-banner" role="note">BETA / TEST VERSION — This portfolio is currently under development.</div>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="scroll-progress" aria-hidden="true"><span></span></div>
-
-  <header class="header">
-    <a class="brand" href="#home" aria-label="Max Wright home"><span class="brand-symbol">M<span>.</span></span><span class="brand-name">MAX WRIGHT<small>INDEPENDENT BUILDER</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a><a href="#work">Selected work</a><a href="#approach">Approach</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
-    </nav>
+<body id="home" data-page="index">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap topbar">
+      <a class="logo" href="index.html" aria-label="Max Wright home"><svg class="mark" aria-hidden="true" viewBox="0 0 82 36" fill="currentColor"><path d="M0 34 12 2h9l4 18L37 2h8l4 18L61 2h8L49 34h-8l-4-18-12 18h-7l-4-17-5 17z"/><path d="M57 2h9l3 17L75 2h7L70 34h-8z"/></svg></a>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="video-editing.html">Video Editing</a>
+        <a href="web-development.html">Web Development</a>
+        <a href="app-development.html">App Development</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="head-actions"><a href="contact.html" class="btn black"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.2 5.4a2.2 2.2 0 0 0 2.6 0L20.5 6"/></svg>Get in touch</a><button type="button" class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 17h18"/></svg><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+    </div>
   </header>
-
-  <main id="home">
-    <section class="hero">
-      <div class="hero-grid"></div>
-      <div class="hero-content">
-        <div class="eyebrow reveal"><span class="eyebrow-dot"></span> PORTFOLIO / 2026 <span class="eyebrow-rule"></span> AUSTRALIA</div>
-        <h1 class="hero-title reveal">I make ideas<br> <span class="outline-word">work</span><span class="hero-period">.</span><br><span class="hero-title-last">Then make them better<span class="hero-period">.</span></span></h1>
-        <div class="hero-bottom reveal">
-          <p>I'm Max Wright, an aspiring IT professional who enjoys turning curiosity into practical projects, exploring how technology works and finding better ways to solve problems.</p>
-          <a class="round-link" href="#work" aria-label="Explore selected work"><span>EXPLORE<br>MY WORK</span><b>↓</b></a>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Abstract animated three dimensional digital sculpture">
-        <div class="art-halo halo-one"></div><div class="art-halo halo-two"></div>
-        <div class="orbital orbital-one"></div><div class="orbital orbital-two"></div>
-        <div class="sculpture"><div class="sculpture-core"></div><div class="sculpture-ring ring-one"></div><div class="sculpture-ring ring-two"></div><div class="sculpture-ring ring-three"></div><div class="sculpture-shine"></div></div>
-        <div class="art-label label-top"><span>01 /</span> CURIOSITY IN MOTION</div>
-        <div class="art-label label-bottom">THINK <i>↗</i> BUILD <i>↗</i> REFINE</div>
-        <div class="floating-code code-one">const idea = build();</div><div class="floating-code code-two">010010 / 101101</div>
-      </div>
-      <div class="hero-scroll"><span>SCROLL TO EXPLORE</span><i></i></div>
-      <div class="hero-index">MW — 001</div>
-    </section>
-
-    <section class="cinema-scroll" id="work" aria-label="A cinematic scroll experience"><div class="cinema-sticky"><canvas class="cinema-canvas" id="cinemaCanvas" aria-hidden="true"></canvas><div class="cinema-vignette"></div><div class="cinema-topline"><span>MW / DIGITAL WORLDS</span><span>SCROLL TO DESCEND</span></div><div class="cinema-copy cinema-copy-one"><span class="cinema-kicker">01 / FEATURED PROJECT</span><h2>Part<em>Pilot.</em></h2><p>PC hardware research, compatibility checks, upgrade recommendations and Australian price comparisons.</p><a href="partpilot.html">EXPLORE PROJECT ↗</a></div><div class="cinema-copy cinema-copy-two"><span class="cinema-kicker">02 / PLACEHOLDER</span><h2>Placeholder<em> 02.</em></h2><p>A reserved destination for a future project.</p></div><div class="cinema-copy cinema-copy-three"><span class="cinema-kicker">03 / PLACEHOLDER</span><h2>Placeholder<em> 03.</em></h2><p>A reserved destination for a future project.</p></div><div class="cinema-counter"><span id="cinemaFrame">01</span><i></i><span>03</span></div><div class="cinema-scrollline"><span></span></div></div></section>
-
-    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>SOFTWARE DEVELOPMENT</span><b>✳</b><span>PC HARDWARE</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CONTINUOUS LEARNING</span><b>✳</b><span>SOFTWARE DEVELOPMENT</span><b>✳</b><span>PC HARDWARE</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>CONTINUOUS LEARNING</span><b>✳</b></div></section>
-
-    <section class="intro section-shell" id="about">
-      <div class="section-meta reveal"><span>01 — THE PERSON</span><span>ABOUT ME</span></div>
-      <div class="intro-layout">
-        <h2 class="display-heading reveal">Curious mind.<br><span class="muted-word">Practical mindset.</span></h2>
-        <div class="intro-copy reveal"><span class="tiny-cross">✳</span><p class="intro-lead">I like understanding how things work, taking them apart, and figuring out how to make them work better.</p><p>My interests sit around software, computer hardware and IT problem-solving. I learn best by getting hands-on, researching unfamiliar ideas and building things that have a real purpose.</p><p>This portfolio is a living record of that process — the projects, experiments and skills I'm developing along the way.</p><a class="underlined-link" href="#work">GET TO KNOW MY WORK <span>↘</span></a></div>
-      </div>
-      <div class="intro-stamp" aria-hidden="true">ALWAYS<br>LEARNING<span>✳</span></div>
-    </section>
-
-    
-
-    <section class="approach section-shell" id="approach">
-      <div class="section-meta reveal"><span>03 — HOW I THINK</span><span>THE APPROACH</span></div>
-      <div class="approach-head"><h2 class="display-heading reveal">Progress is<br><span class="muted-word">built, not found.</span></h2><p class="reveal">Every project is an opportunity to learn something new. My process is simple, practical and always evolving.</p></div>
-      <div class="steps">
-        <article class="step reveal"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Explore</h3><p>Start with a question, research the problem and understand what matters.</p><span class="step-line"></span></article>
-        <article class="step reveal"><span class="step-number">02</span><div class="step-icon">⌘</div><h3>Build</h3><p>Turn what I've learned into something useful through hands-on work.</p><span class="step-line"></span></article>
-        <article class="step reveal"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Improve</h3><p>Test what works, learn from what doesn't and make the next version better.</p><span class="step-line"></span></article>
+  <main id="main">
+    <section class="landscape" aria-label="Introduction">
+      <img class="ranges" src="assets/ranges.webp" width="2060" height="763" alt="" fetchpriority="high">
+      <div class="wrap hero">
+        <h1>Max Wright<span>.</span></h1>
+        <p>Developer &amp; Video Editor</p>
+        <span class="location"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Victoria, Australia</span>
+        <div class="actions"><a href="#work" class="btn primary">View my work</a><a href="https://github.com/NaSlaya" class="btn ghost"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.1.79-.25.79-.56v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.52-1.35-1.28-1.7-1.28-1.7-1.06-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.51-1.48.11-3.07 0 0 .98-.31 3.19 1.19.92-.26 1.9-.39 2.9-.39.99 0 1.98.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.63 1.59.24 2.77.12 3.07a4.5 4.5 0 0 1 1.2 3.11c0 4.45-2.71 5.43-5.29 5.72.41.36.78 1.07.78 2.16v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a></div>
       </div>
     </section>
-
-    <section class="toolkit section-shell">
-      <div class="section-meta reveal"><span>04 — CURRENT INTERESTS</span><span>GROWING TOOLKIT</span></div>
-      <div class="toolkit-layout"><h2 class="display-heading reveal">Things I'm<br><span class="muted-word">getting into.</span></h2><div class="toolkit-list reveal"><div><span>01</span><b>Computer hardware</b><small>Components, specifications & system building</small><i>↗</i></div><div><span>02</span><b>Software development</b><small>Applications, interfaces & practical tools</small><i>↗</i></div><div><span>03</span><b>IT troubleshooting</b><small>Diagnostics, networking & problem-solving</small><i>↗</i></div><div><span>04</span><b>Independent learning</b><small>Research, experimentation & documentation</small><i>↗</i></div></div></div>
+    <section class="wrap work" id="work" aria-labelledby="selected">
+      <div class="section-top"><h2 id="selected">Selected work</h2>
+        <div class="views" role="group" aria-label="Work layout" hidden><button aria-label="Grid view" title="Grid view" data-view="grid" aria-pressed="true"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button><button aria-label="List view" title="List view" data-view="list" aria-pressed="false"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg></button></div>
+      </div>
+      <div class="categories">
+        <a href="video-editing.html" class="category" aria-label="Video editing"><div class="art still" aria-hidden="true"><img src="assets/last-light.webp" width="834" height="469" alt="Mountain biker silhouetted against an orange sky"><span class="watch"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M7 4.7Q7 3 8.6 3.9L21 11.2Q22 12 21 12.8L8.6 20.1Q7 21 7 19.3Z"/></svg> 0:12</span></div><div><h3>Video editing</h3><p>Last Light, a mountain bike edit</p></div></a>
+        <a href="web-development.html" class="category" aria-label="Web development"><div class="art forma-art" aria-hidden="true"><div class="laptop"><div class="lcd"><div class="formabar"><b>Forma</b><span>Projects　　　　 Studio　　　　Contact</span></div><div class="formascene"><img src="assets/house.webp" alt="" width="834" height="941"><strong>House<br>in Light</strong><span>Residential &nbsp; / &nbsp; Architecture</span></div></div></div></div><div><h3>Web development</h3><p>PartFinder, Forma and PetSniper</p></div></a>
+        <a href="app-development.html" class="category" aria-label="App development"><div class="art app-art" aria-hidden="true"><div class="device"><div class="screen"><div class="status"><b>9:41</b><i></i><span>▴ ▰</span></div><div class="pf-head"><div class="pf-brand"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="7" y="10" width="24" height="18" rx="3" stroke="#e6f2f1" stroke-width="2.5"/><path d="M15 34h10m-5-6v6" stroke="#e6f2f1" stroke-width="2.5" stroke-linecap="round"/><rect x="34" y="10" width="7" height="24" rx="2" stroke="#a9bdbd" stroke-width="2"/><circle cx="37.5" cy="15" r="1" fill="#9df8da"/><circle cx="27" cy="24" r="9" fill="#142926" stroke="#9df8da" stroke-width="3"/><path d="m33.7 30.7 8 8" stroke="#9df8da" stroke-width="4" stroke-linecap="round"/></svg><b>Part<span>Finder</span></b></div><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.2 5.4a2.2 2.2 0 0 0 2.6 0L20.5 6"/></svg></div><div class="pf-hero"><div><small>PC parts, Australia</small><strong>Find your<br><span>next upgrade.</span></strong><p>Compare prices, check your build and find the right parts for your PC.</p><div class="pf-search"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>Search PC parts <span>Search</span></div></div><img class="gpu" src="assets/graphics-card.svg" alt="" width="640" height="470"></div><b class="start">Get started</b><div class="mini-row"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M12 18v3M8 21h8"/></svg><b>My PC</b></div><div class="mini-row"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2 3 14h7l-1 8 12-13h-8Z"/></svg><b>Upgrade planner</b></div><div class="mini-row"><svg class="icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><b>Price finder</b></div></div></div></div><div><h3>App development</h3><p>PartFinder and Pulse Visualizer</p></div></a>
+      </div>
     </section>
-
-    <section class="contact section-shell" id="contact">
-      <div class="contact-orb"></div><div class="section-meta reveal"><span>05 — THE NEXT STEP</span><span>GET IN TOUCH</span></div>
-      <div class="contact-content reveal"><span class="contact-kicker">HAVE SOMETHING IN MIND?</span><h2>Let's make<br><span>something happen.</span></h2><p>I'm interested in opportunities to learn, gain experience and connect with people in the IT industry.</p><a class="contact-button" href="mailto:wrightmax119@gmail.com">START A CONVERSATION <b>↗</b></a><small>wrightmax119@gmail.com</small></div>
-      <div class="contact-side">MAX WRIGHT<br><span>AVAILABLE FOR WHAT'S NEXT</span></div>
-    </section>
+    <section class="wrap strip" id="about"><div><h2>About me</h2><p>I’m Max, a developer and video editor based in Victoria. Building PCs led me to develop <a class="inline" href="partfinder.html">PartFinder</a>, a way to compare upgrades against the parts you already own.</p></div><a href="about.html" class="btn ghost">More about me</a></section>
   </main>
-
-  <footer class="footer"><a class="footer-brand" href="#home">MAX WRIGHT<span>.</span></a><span>BUILT WITH CURIOSITY © 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
+  <footer><div class="wrap foot"><div><a class="logo" href="index.html" aria-label="Max Wright home"><svg class="mark" aria-hidden="true" viewBox="0 0 82 36" fill="currentColor"><path d="M0 34 12 2h9l4 18L37 2h8l4 18L61 2h8L49 34h-8l-4-18-12 18h-7l-4-17-5 17z"/><path d="M57 2h9l3 17L75 2h7L70 34h-8z"/></svg></a><span>© 2026 Max Wright</span></div><div><a href="about.html">About</a><a href="https://github.com/NaSlaya">GitHub</a><a href="contact.html">Contact</a></div></div></footer>
 </body>
 </html>
