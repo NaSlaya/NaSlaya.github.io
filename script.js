@@ -62,26 +62,6 @@ if (copy) {
     }
   });
 }
-const film = document.getElementById('film');
-if (film) {
-  const bar = document.querySelector('.chapters');
-  const chapters = [...bar.querySelectorAll('button')];
-  bar.hidden = false;
-  for (const button of chapters) {
-    button.addEventListener('click', () => {
-      film.currentTime = Number(button.dataset.seek);
-      film.play().catch(() => film.focus());
-    });
-  }
-  film.addEventListener('timeupdate', () => {
-    chapters.forEach((b, i) => {
-      const here = film.currentTime >= Number(b.dataset.seek)
-        && film.currentTime < Number(chapters[i+1]?.dataset.seek || film.duration);
-      if (here) b.setAttribute('aria-current', 'true');
-      else b.removeAttribute('aria-current');
-    });
-  });
-}
 const studio = document.querySelector('.studio');
 if (studio) {
   const links = [...studio.querySelectorAll('.gallery-links a')];
